@@ -1,0 +1,10 @@
+-keep class com.anamar.core.** { *; }
+-keep interface com.anamar.core.** { *; }
+-keep class rikka.shizuku.** { *; }
+-keep interface rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }
+-keep interface moe.shizuku.** { *; }
+-keepclassmembers class * extends rikka.shizuku.ShizukuProvider { *; }
+-keepclassmembers class com.anamar.core.engine.ShellUserService { *; }
+-dontwarn rikka.shizuku.**
+-dontwarn moe.shizuku.**

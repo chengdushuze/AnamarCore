@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Anamar Core</string>
+    <string name="touch_mapping_desc">Maps hardware keys (Volume / Gamepad) to real touch taps on your Anamar Core TouchMapping zones.</string>
+</resources>
