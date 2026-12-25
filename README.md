@@ -3,7 +3,7 @@
 **Anamar Core** (`com.anamar.core`) is a free, ad-free, 100% local Android Game Space, performance tuner, and real-time hardware HUD built with an Obsidian/Cyan/Purple cyber UI. It runs entirely on-device with **no backend, no account, and no ads**, and works across almost all chipsets (**Snapdragon, MediaTek, Exynos, Tensor, and Unisoc**).
 
 > **Version:** `1.0.1` (`versionCode = 2`)  
-> **Official Website:** [anamarcore.chengdushuze.com](https://anamarcore.chengdushuze.com)  
+> **Official Website:** [core.anamarapk.app](https://core.anamarapk.app/)  
 > **Support & Updates:** [Telegram — @muhammad_abdullah_amir](https://t.me/muhammad_abdullah_amir)  
 > **A Project By Chengdu Shuze International** · **Created with ❤️ by AnamarAPK**
 
